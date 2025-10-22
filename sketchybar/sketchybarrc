@@ -22,7 +22,7 @@ sketchybar --add event aerospace_workspace_change
 launchctl unload -F /System/Library/LaunchAgents/com.apple.OSDUIHelper.plist > /dev/null 2>&1 &
 
 # Setting up the general bar appearance of the bar
-# Matched to aerospace outer.top=40 (bar height=32 fits perfectly with 8px offset)
+# Flush with top of screen, 40px total space (32px bar + 8px gap below)
 # Transparent bar for dynamic island effect
 bar=(
   height=32
@@ -32,7 +32,7 @@ bar=(
   sticky=on
   padding_right=10
   padding_left=10
-  y_offset=8
+  y_offset=0
   margin=0
   blur_radius=0
   notch_width=0
