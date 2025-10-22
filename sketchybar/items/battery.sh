@@ -5,7 +5,8 @@ battery=(
   icon.font="$FONT:Regular:19.0"
   padding_right=5
   padding_left=0
-  label.drawing=off
+  label.drawing=on
+  label.font="$FONT:Regular:13.0"
   update_freq=120
   updates=on
 )

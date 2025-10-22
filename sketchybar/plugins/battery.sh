@@ -29,4 +29,4 @@ if [[ $CHARGING != "" ]]; then
   COLOR=$GREEN
 fi
 
-sketchybar --set $NAME drawing=$DRAWING icon="$ICON" icon.color=$COLOR icon.width=25
+sketchybar --set $NAME drawing=$DRAWING icon="$ICON" icon.color=$COLOR icon.width=25 label="${PERCENTAGE}%"
